@@ -1,0 +1,1 @@
+A estrutura do projeto inclui a implementação de estruturas de dados adequadas e algoritmos eficientes para realizar as análises necessárias. A documentação detalhada sobre a especificação, projeto e implementação do sistema pode ser encontrada no repositório do GitHub.
