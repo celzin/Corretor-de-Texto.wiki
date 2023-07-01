@@ -1,0 +1,1 @@
+Os requisitos para a execução do projeto incluem o sistema operacional Linux, um arquivo de texto em formato ASCII sem formatação e um arquivo contendo as "stop words" a serem desconsideradas na análise. Além disso, é necessário fornecer um arquivo com um conjunto de expressões a serem analisadas.
