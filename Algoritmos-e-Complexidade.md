@@ -1,0 +1,1 @@
+O projeto utiliza diversos algoritmos para realizar as análises de texto, como algoritmos de processamento de strings e busca em texto. A complexidade desses algoritmos é analisada e documentada no repositório.
