@@ -1,0 +1,1 @@
+As instruções completas para executar o projeto em diferentes ambientes e com arquivos de entrada diferentes dos utilizados nos testes podem ser encontradas no arquivo README.md do repositório.
