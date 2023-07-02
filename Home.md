@@ -15,9 +15,7 @@ A Wiki do Projeto de Auxílio à Redação tem como objetivo fornecer informaç�
 
 # Sumário
 
-- [Sobre o Projeto](https://github.com/celzin/Corretor-de-Texto/wiki/Sobre-o-Projeto)
-- [Requisitos](https://github.com/celzin/Corretor-de-Texto/wiki/Requisitos)
-- [Funcionalidades]()
-- [Estrutura do Projeto](https://github.com/celzin/Corretor-de-Texto/wiki/Estrutura-do-Projeto)
-- [Algoritmos e Complexidade](https://github.com/celzin/Corretor-de-Texto/wiki/Algoritmos-e-Complexidade)
-- [Instruções de Execução]()
+- [Sobre o Projeto](https://github.com/celzin/Corretor-de-Texto/wiki/1.--Sobre-o-Projeto)
+- [Estrutura do Projeto](https://github.com/celzin/Corretor-de-Texto/wiki/2.--Estrutura-do-Projeto)
+- [Algoritmos e Complexidade](https://github.com/celzin/Corretor-de-Texto/wiki/3.--Algoritmos-e-Complexidade)
+- [Instruções de Execução](https://github.com/celzin/Corretor-de-Texto/wiki/4.-Instru%C3%A7%C3%B5es-de-Execu%C3%A7%C3%A3o)
