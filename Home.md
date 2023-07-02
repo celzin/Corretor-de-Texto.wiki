@@ -5,7 +5,7 @@
   <img align="center" alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 </div>
 
-# Resumo
+# Resumo :page_with_curl:
 
 <div align="justify">
 
@@ -13,7 +13,7 @@ A Wiki do projeto de **`Corretor de Texto`** tem como objetivo fornecer informa�
 
 </div>
 
-# Sumário
+# Sumário :bookmark_tabs:
 
 - [Visão Geral do Projeto](https://github.com/celzin/Corretor-de-Texto/wiki/1.--Vis%C3%A3o-Geral-do-Projeto)
 - [Estrutura do Projeto](https://github.com/celzin/Corretor-de-Texto/wiki/2.--Estrutura-do-Projeto)
