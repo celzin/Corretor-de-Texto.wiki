@@ -15,7 +15,7 @@ A Wiki do Projeto de Corretor de Texto tem como objetivo fornecer informações 
 
 # Sumário
 
-- [Sobre o Projeto](https://github.com/celzin/Corretor-de-Texto/wiki/1.--Vis%C3%A3o-Geral-do-Projeto)
+- [Visão Geral do Projeto](https://github.com/celzin/Corretor-de-Texto/wiki/1.--Vis%C3%A3o-Geral-do-Projeto)
 - [Estrutura do Projeto](https://github.com/celzin/Corretor-de-Texto/wiki/2.--Estrutura-do-Projeto)
 - [Algoritmos e Complexidade](https://github.com/celzin/Corretor-de-Texto/wiki/3.--Algoritmos-e-Complexidade)
 - [Instruções de Execução](https://github.com/celzin/Corretor-de-Texto/wiki/4.-Instru%C3%A7%C3%B5es-de-Execu%C3%A7%C3%A3o)
